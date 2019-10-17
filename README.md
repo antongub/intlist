@@ -14,3 +14,6 @@ The Task (in German) is [here](https://gitlab.com/antongub/intlist/blob/master/T
 ## Docker
 1. Build: `docker build -t intlist .`  
 2. Initialize and execute:`docker run --rm -it -v /path/to/project:/usr/intlist --name intlist intlist`
+
+If you get an error message with opening the `start.sh` file it is probably because you're on windows.  
+So you firstly need to convert the `start.sh` Newlines CR-LF to Unix Format
