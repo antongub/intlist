@@ -1,5 +1,13 @@
+/***************************************************************************************
+	intlist.cpp
+		implements the intlist methods
+
+	Anton Gubenko, 2019
+***************************************************************************************/
+
 #include <iostream>
 #include "intlist.h"
+
 
 IntList::IntList() {
     mHead = NULL;
@@ -133,7 +141,7 @@ void IntList::insert(int position, int value) {
         if(mHead == NULL)
             return;
 
-        IntElement *pCurrentElement = new IntElement();
+        IntElement *pCurrentElement;
         int count = 1;
         pCurrentElement = mHead;
         while (count != position) {

@@ -1,3 +1,10 @@
+/***************************************************************************************
+	init_test.cpp
+		 implements the test functions
+
+	Anton Gubenko, 2019
+***************************************************************************************/
+
 #include "init_test.h"
 #include "../intlist/intlist.h"
 #include <cassert>
@@ -5,9 +12,10 @@
 
 using namespace std;
 
+
 void init_test() {
     cout << "If there is no 'success' message appearing, it means a Test went wrong." << endl;
-    
+
     testConstructorIntList();
     testDestructIntList();
 
